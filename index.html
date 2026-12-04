@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Киноға шақыру</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="particlesCanvas" aria-hidden="true"></canvas>
+  <div class="aurora aurora-one"></div>
+  <div class="aurora aurora-two"></div>
+  <div class="aurora aurora-three"></div>
+
+  <button class="music-toggle glass" id="musicToggle" type="button" aria-pressed="false" aria-label="Включить музыку">
+    <span class="music-icon" aria-hidden="true">♪</span>
+    <span class="music-text">Музыка</span>
+  </button>
+  <audio id="romanticAudio" src="Music/m-anil-emre-daldal.mp3" preload="auto" loop></audio>
+
+  <main class="page-shell">
+    <section class="hero glass" id="questionScreen" aria-labelledby="mainQuestion">
+      <div class="mini-badge">Кешкі сыйлық</div>
+      <h1 id="mainQuestion" class="typewriter" aria-label="Бүгін кешке менімен киноға барасын ба?">
+        <span id="typedText"></span><span class="caret" aria-hidden="true"></span>
+      </h1>
+      <div class="hint-message" id="hintMessage" aria-live="polite"></div>
+      <div class="actions" id="actions">
+        <button class="choice-btn yes-btn" id="yesBtn" type="button">❤️ Ия</button>
+        <button class="choice-btn no-btn" id="noBtn" type="button">💔 Жоқ</button>
+      </div>
+    </section>
+
+    <section class="answer-screen" id="answerScreen" aria-hidden="true">
+      <div class="photo-rain" id="photoRain" aria-hidden="true"></div>
+      <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+      <div class="answer-content glass">
+        <p class="celebrate">Ура! ❤️</p>
+        <h2>Кешке көріскенше</h2>
+        <div class="date-card">
+          <div class="date-row"><span>📍 Орналасуы:</span><strong>Үйіңнен алып кетемін❤️</strong></div>
+          <div class="date-row"><span>🕒 Уақыты:</span><strong>04.12 (Ертең)</strong></div>
+          <div class="date-row"><span>🎥 Фильм:</span><strong>Заман back 2</strong></div>
+        </div>
+        <div class="countdown-card" aria-live="polite">
+          <span>көрісуімізге дейін</span>
+          <strong id="countdown">--:--:--</strong>
+        </div>
+        <button class="ticket-btn" id="ticketBtn" type="button">Открыть билет 🎟️</button>
+        <div class="movie-ticket" id="movieTicket" aria-hidden="true">
+          <div class="ticket-edge" aria-hidden="true"></div>
+          <div class="ticket-main">
+            <span class="ticket-kicker">premium cinema date</span>
+            <h3>Билет на двоих</h3>
+            <div class="ticket-grid">
+              <span>Ряд</span><strong>романтичный</strong>
+              <span>Место</span><strong>рядом со мной</strong>
+              <span>Статус</span><strong>❤️</strong>
+            </div>
+          </div>
+        </div>
+        <div class="dress-card">
+          <span>Dress code: Ғажайып күлкін</span>
+          <span>Өзінмен бірге: Көтерінкі көңіл күй</span>
+        </div>
+        <button class="wait-btn" id="noteBtn" type="button">Күтемін ❤️</button>
+      </div>
+      <div class="love-note glass" id="loveNote" aria-hidden="true">
+        <button class="note-close" id="noteClose" type="button" aria-label="Закрыть">×</button>
+        <span>естелік</span>
+        <p>Мен шыныменде осы кешті сенімен өткізгім келеді Иношм❤️.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
